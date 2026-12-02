@@ -1,0 +1,10 @@
+<resources>
+    <plurals name="video_count">
+        <item quantity="one">%d Video</item>
+        <item quantity="other">%d Videos</item>
+    </plurals>
+    <plurals name="new_video_count">
+        <item quantity="one">%d New Added</item>
+        <item quantity="other">%d New Added</item>
+    </plurals>
+</resources>

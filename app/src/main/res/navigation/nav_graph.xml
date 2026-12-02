@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_folders">
+    <fragment
+        android:id="@+id/nav_folders"
+        android:name="com.diehard.allvideopalyer.presentation.folders.FoldersFragment"
+        android:label="@string/folders_title">
+        <action
+            android:id="@+id/action_nav_folders_to_video_list"
+            app:destination="@id/video_list_fragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/nav_videos"
+        android:name="com.diehard.allvideopalyer.presentation.videolist.VideosFragment"
+        android:label="@string/all_videos_title" />
+    <fragment
+        android:id="@+id/video_list_fragment"
+        android:name="com.diehard.allvideopalyer.presentation.videolist.VideoListFragment"
+        android:label="@string/videos_in_folder">
+        <argument android:name="folderId" app:argType="string" />
+        <argument android:name="folderName" app:argType="string" />
+    </fragment>
+</navigation>
